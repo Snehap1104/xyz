@@ -3,7 +3,7 @@ pipeline {
 
     environment {
         DOCKERHUB_CREDENTIALS = 'dockerhub'  // Your Jenkins DockerHub credentials ID
-        IMAGE_NAME = 'sneha2311/ise3'    // Docker Hub repo name
+        IMAGE_NAME = 'sneha2311/my-java-app'    // Docker Hub repo name
     }
 
     stages {
